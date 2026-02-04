@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "73966790046",
+    "project_id": "gso43-sherly",
+    "storage_bucket": "gso43-sherly.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:73966790046:android:28ffb7b34669fea497e28f",
+        "android_client_info": {
+          "package_name": "com.example.firebase_sherly"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD2F3LlPnMc0XDgmxgCMi99ObPOYvUR9A4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
